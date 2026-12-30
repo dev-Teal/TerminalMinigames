@@ -20,7 +20,7 @@ Python 표준 라이브러리만 사용하므로 별도 패키지 설치가 필�
 ## 빠른 시작
 
 ```sh
-git clone https://github.com/Teal-ios/TerminalMinigames.git
+git clone https://github.com/dev-Teal/TerminalMinigames.git
 cd TerminalMinigames
 ./arcade
 ```
